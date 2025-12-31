@@ -1,0 +1,110 @@
+@import '@fontsource/playfair-display/400.css';
+@import '@fontsource/playfair-display/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background-color: hsl(var(--obsidian));
+    color: hsl(var(--cream));
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  :root {
+    /* Luxury Watch Store Theme */
+    --gold: 43 74% 49%;
+    --gold-light: 43 74% 60%;
+    --gold-dark: 43 74% 35%;
+    --obsidian: 220 20% 8%;
+    --charcoal: 220 15% 13%;
+    --cream: 40 30% 92%;
+    
+    --background: 220 20% 8%;
+    --foreground: 40 30% 92%;
+
+    --card: 220 15% 13%;
+    --card-foreground: 40 30% 92%;
+
+    --popover: 220 15% 13%;
+    --popover-foreground: 40 30% 92%;
+
+    --primary: 43 74% 49%;
+    --primary-foreground: 220 20% 8%;
+
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 40 30% 92%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 43 74% 49%;
+    --accent-foreground: 220 20% 8%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 40 30% 92%;
+
+    --border: 43 30% 25%;
+    --input: 220 15% 18%;
+    --ring: 43 74% 49%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 220 15% 10%;
+    --sidebar-foreground: 40 30% 92%;
+    --sidebar-primary: 43 74% 49%;
+    --sidebar-primary-foreground: 220 20% 8%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 40 30% 92%;
+    --sidebar-border: 220 15% 20%;
+    --sidebar-ring: 43 74% 49%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-light)) 100%);
+  }
+
+  .gradient-dark {
+    background: linear-gradient(180deg, hsl(var(--obsidian)) 0%, hsl(var(--charcoal)) 100%);
+  }
+}
